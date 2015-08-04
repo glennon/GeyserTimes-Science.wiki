@@ -1,4 +1,6 @@
-Let's start with an inventory of problems with geyser datasets.
+*Data Shortcomings*
+
+Rationale: Illustrate common problems and create a starting point for brainstorming solutions. While some of these issues may be impractical to solve, mobile computing, data loggers, crowdsourcing and/or field observation may afford methods for improvements.
 
 * Missing data
   * not observed, so not reported

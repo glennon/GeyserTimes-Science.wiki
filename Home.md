@@ -1,7 +1,8 @@
 Let's start with an inventory of problems with geyser datasets.
 
 * Missing data
-  * nighttime data
+  * not observed, so not reported
+    * nighttime data
   * ambiguous closed intervals
 * Misidentified eruptions
   * wrong geyser

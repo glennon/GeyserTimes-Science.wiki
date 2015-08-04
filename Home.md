@@ -1,4 +1,4 @@
-*Data Shortcomings*
+*Geyser Observation Data Shortcomings*
 
 Rationale: Illustrate common problems and create a starting point for brainstorming solutions. While some of these issues may be impractical to solve, mobile computing, data loggers, crowdsourcing and/or field observation may afford methods for improvements.
 

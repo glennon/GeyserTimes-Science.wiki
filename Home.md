@@ -1,4 +1,4 @@
-(to prevent spam, please contact @glennon to be added as a editor to this wiki)
+(to prevent spam, editing the wiki requires collaborator privileges. Please contact @glennon to be added as a editor to this wiki)
 
 *Feature Requests*
 

@@ -1,3 +1,5 @@
+(to prevent spam, please contact @glennon to be added as a editor to this wiki)
+
 *Feature Requests*
 
 * Video: suggested by Sue Kieffer
